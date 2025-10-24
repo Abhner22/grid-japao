@@ -1,0 +1,38 @@
+:root {
+    --cor-zero: white;
+    --cor-um: #D95D41;
+    --cor-dois: #F28D52;
+    --cor-tres: #732439;
+    --cor-quatro: #BF2642;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: var(--cor-zero);
+}
+
+.kyoto {
+    display: flex;
+    flex-direction: column;
+}
+
+.kyoto-texto {
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    gap: none;
+    
+    top: 160px;
+    width: 100;
+}
+
+.kyoto-texto h1 {
+    font-weight: 900;
+    font-size: 50px;
+}
+
+.kyoto img {
+    display: flex;
+    width: 500px;
+    height: auto;
+}
