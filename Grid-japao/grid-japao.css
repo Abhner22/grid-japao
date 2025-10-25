@@ -4,11 +4,17 @@
     --cor-dois: #F28D52;
     --cor-tres: #732439;
     --cor-quatro: #BF2642;
+    --cor-cinco: black;
 }
 
 body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     color: var(--cor-zero);
+    background-color: var(--cor-cinco);
+}
+
+body img {
+    border-radius: 10px;
 }
 
 .kyoto {
@@ -35,4 +41,48 @@ body {
     display: flex;
     width: 500px;
     height: auto;
+}
+
+.history {
+    max-width:40%;
+    height: 300px;
+    border-radius: 10px;
+
+    background-color: var(--cor-quatro);
+}
+.history-texto {
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+}
+
+.history-text p{
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.find-your-zen {
+    background-color: var(--cor-dois);
+    border-radius: 10px;
+    max-width:40%;
+    height: 100px;
+}
+
+.find-your-zen-texto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
